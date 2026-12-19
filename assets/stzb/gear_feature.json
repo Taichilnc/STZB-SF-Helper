@@ -1,0 +1,6981 @@
+[
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10101, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10102, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10103, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10104, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10105, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10106, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10107, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10108, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10109, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10110, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 1, 
+        "id": 10111, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10201, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10202, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10203, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10204, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10205, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10206, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10207, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10208, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10209, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10210, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 1, 
+        "id": 10211, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10301, 
+        "name": "强击"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10302, 
+        "name": "强击"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10303, 
+        "name": "强击"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10304, 
+        "name": "强击"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 1, 
+        "id": 10305, 
+        "name": "强击"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10306, 
+        "name": "强击"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10307, 
+        "name": "强击"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10308, 
+        "name": "强击"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10309, 
+        "name": "强击"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10401, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10402, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10403, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10404, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10405, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10406, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 1, 
+        "id": 10407, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10501, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10502, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10503, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10504, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 1, 
+        "id": 10505, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10506, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10507, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10508, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10509, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10601, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10602, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10603, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10604, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10605, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10606, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10607, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10608, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10609, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 1, 
+        "id": 10610, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 1, 
+        "id": 10611, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20101, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20102, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20103, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20104, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20105, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20106, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20107, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20108, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20109, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20110, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 2, 
+        "id": 20111, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20201, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20202, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20203, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20204, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20205, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20206, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20207, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20208, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20209, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20210, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 2, 
+        "id": 20211, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20301, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20302, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20303, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20304, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20305, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20306, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20307, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20308, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20309, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20310, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 2, 
+        "id": 20311, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20401, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20402, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20403, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20404, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20405, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20406, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20407, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20408, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20409, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20410, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 2, 
+        "id": 20411, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20501, 
+        "name": "善谋"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20502, 
+        "name": "善谋"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20503, 
+        "name": "善谋"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20504, 
+        "name": "善谋"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20505, 
+        "name": "善谋"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20506, 
+        "name": "善谋"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20507, 
+        "name": "善谋"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20508, 
+        "name": "善谋"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20509, 
+        "name": "善谋"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20510, 
+        "name": "善谋"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 2, 
+        "id": 20511, 
+        "name": "善谋"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20601, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20602, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20603, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20604, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20605, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20606, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20607, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20608, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20609, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 2, 
+        "id": 20610, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 2, 
+        "id": 20611, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30101, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30102, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30103, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30104, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30105, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30106, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30107, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30108, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30109, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30110, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 3, 
+        "id": 30111, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30201, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30202, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30203, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30204, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30205, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30206, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 3, 
+        "id": 30207, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30301, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30302, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30303, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 3, 
+        "id": 30304, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30305, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30306, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30307, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30308, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30401, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30402, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30403, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30404, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30405, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30406, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30407, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30408, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30409, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30410, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 3, 
+        "id": 30411, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30501, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30502, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30503, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30504, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30505, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30506, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30507, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30508, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30509, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30510, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 3, 
+        "id": 30511, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30601, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30602, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30603, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30604, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30605, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30606, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30607, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30608, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30609, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30610, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 3, 
+        "id": 30611, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30701, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30702, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30703, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 3, 
+        "id": 30704, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30705, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30706, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30707, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 3, 
+        "id": 30708, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40101, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40102, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40103, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40104, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40105, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40106, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40107, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40108, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40109, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40110, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 4, 
+        "id": 40111, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40201, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40202, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40203, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40204, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40205, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40206, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40207, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40208, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40209, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40210, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 4, 
+        "id": 40211, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40301, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40302, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40303, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40304, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40305, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40306, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40307, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40308, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40309, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40310, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 4, 
+        "id": 40311, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40401, 
+        "name": "识破"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40402, 
+        "name": "识破"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40403, 
+        "name": "识破"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 4, 
+        "id": 40404, 
+        "name": "识破"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40405, 
+        "name": "识破"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40406, 
+        "name": "识破"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40407, 
+        "name": "识破"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40408, 
+        "name": "识破"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40501, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40502, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40503, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40504, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40505, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40506, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40507, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40508, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40509, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40510, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 4, 
+        "id": 40511, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40601, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40602, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40603, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40604, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40605, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40606, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40607, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40608, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40609, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 4, 
+        "id": 40610, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 4, 
+        "id": 40611, 
+        "name": "英勇"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50101, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50102, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50103, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50104, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50105, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50106, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50107, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50108, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50109, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50110, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 5, 
+        "id": 50111, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50201, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50202, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50203, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50204, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50205, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50206, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50207, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50208, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50209, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50210, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 5, 
+        "id": 50211, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50301, 
+        "name": "颖悟"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50302, 
+        "name": "颖悟"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50303, 
+        "name": "颖悟"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50304, 
+        "name": "颖悟"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50305, 
+        "name": "颖悟"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50306, 
+        "name": "颖悟"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50307, 
+        "name": "颖悟"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50308, 
+        "name": "颖悟"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50309, 
+        "name": "颖悟"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50310, 
+        "name": "颖悟"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 5, 
+        "id": 50311, 
+        "name": "颖悟"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50401, 
+        "name": "驱火"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50402, 
+        "name": "驱火"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50403, 
+        "name": "驱火"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50404, 
+        "name": "驱火"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50405, 
+        "name": "驱火"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50406, 
+        "name": "驱火"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50407, 
+        "name": "驱火"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50408, 
+        "name": "驱火"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50409, 
+        "name": "驱火"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50410, 
+        "name": "驱火"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 5, 
+        "id": 50411, 
+        "name": "驱火"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50501, 
+        "name": "炫惑"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50502, 
+        "name": "炫惑"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50503, 
+        "name": "炫惑"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50504, 
+        "name": "炫惑"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50505, 
+        "name": "炫惑"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50506, 
+        "name": "炫惑"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50507, 
+        "name": "炫惑"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50508, 
+        "name": "炫惑"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50509, 
+        "name": "炫惑"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50510, 
+        "name": "炫惑"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 5, 
+        "id": 50511, 
+        "name": "炫惑"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50601, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50602, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50603, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50604, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50605, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50606, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50607, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50608, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50609, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 5, 
+        "id": 50610, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 5, 
+        "id": 50611, 
+        "name": "筹算"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60101, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60102, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60103, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60104, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60105, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60106, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60107, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60108, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60109, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60110, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 6, 
+        "id": 60111, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60201, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60202, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60203, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60204, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60205, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60206, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60207, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60208, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60209, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60210, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 6, 
+        "id": 60211, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60301, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60302, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60303, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60304, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60305, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60306, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60307, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60308, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60309, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60310, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 6, 
+        "id": 60311, 
+        "name": "亢厉"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60401, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60402, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60403, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60404, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60405, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60406, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60407, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60408, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60409, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60410, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 6, 
+        "id": 60411, 
+        "name": "至策"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60501, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60502, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60503, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60504, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60505, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60506, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60507, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60508, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60509, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60510, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 6, 
+        "id": 60511, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60601, 
+        "name": "击虚"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60602, 
+        "name": "击虚"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60603, 
+        "name": "击虚"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60604, 
+        "name": "击虚"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60605, 
+        "name": "击虚"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 6, 
+        "id": 60606, 
+        "name": "击虚"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 6, 
+        "id": 60607, 
+        "name": "击虚"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70101, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70102, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70103, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70104, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70105, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70106, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 7, 
+        "id": 70107, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70201, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70202, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70203, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70204, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70205, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70206, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70207, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70208, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70209, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70210, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 7, 
+        "id": 70211, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70301, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70302, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70303, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70304, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70305, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70306, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70307, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70308, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70309, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70310, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 7, 
+        "id": 70311, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70401, 
+        "name": "沉稳"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70402, 
+        "name": "沉稳"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70403, 
+        "name": "沉稳"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70404, 
+        "name": "沉稳"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70405, 
+        "name": "沉稳"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70406, 
+        "name": "沉稳"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70407, 
+        "name": "沉稳"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70408, 
+        "name": "沉稳"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70409, 
+        "name": "沉稳"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70410, 
+        "name": "沉稳"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 7, 
+        "id": 70411, 
+        "name": "沉稳"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70501, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70502, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70503, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70504, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70505, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70506, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70507, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70508, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70509, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70510, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 7, 
+        "id": 70511, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70601, 
+        "name": "强韧"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70602, 
+        "name": "强韧"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70603, 
+        "name": "强韧"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70604, 
+        "name": "强韧"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70605, 
+        "name": "强韧"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70606, 
+        "name": "强韧"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70607, 
+        "name": "强韧"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70608, 
+        "name": "强韧"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70609, 
+        "name": "强韧"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70610, 
+        "name": "强韧"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 7, 
+        "id": 70611, 
+        "name": "强韧"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70701, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70702, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70703, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70704, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70705, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 7, 
+        "id": 70706, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 7, 
+        "id": 70707, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80101, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80102, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80103, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80104, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80105, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80106, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80107, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80108, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80109, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80110, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 8, 
+        "id": 80111, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80201, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80202, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80203, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80204, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80205, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80206, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 8, 
+        "id": 80207, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80301, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80302, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80303, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80304, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80305, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80306, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 8, 
+        "id": 80307, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80401, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80402, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80403, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80404, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80405, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80406, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80407, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80408, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80409, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80410, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 8, 
+        "id": 80411, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80501, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80502, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80503, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80504, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80505, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80506, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80507, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80508, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80509, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80510, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 8, 
+        "id": 80511, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80601, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80602, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80603, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80604, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80605, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80606, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80607, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80608, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80609, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80610, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 8, 
+        "id": 80611, 
+        "name": "艮止"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80701, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80702, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80703, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 8, 
+        "id": 80704, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80705, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80706, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80707, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 8, 
+        "id": 80708, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90101, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90102, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90103, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90104, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90105, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90106, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90107, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90108, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90109, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90110, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 9, 
+        "id": 90111, 
+        "name": "稳固"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90201, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90202, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90203, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90204, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90205, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90206, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 9, 
+        "id": 90207, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90301, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90302, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90303, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90304, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90305, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90306, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 9, 
+        "id": 90307, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90401, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90402, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90403, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90404, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90405, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90406, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90407, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90408, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90409, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90410, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 9, 
+        "id": 90411, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90501, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90502, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90503, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90504, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90505, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90506, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90507, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90508, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90509, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90510, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 9, 
+        "id": 90511, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90601, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90602, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90603, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90604, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90605, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90606, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90607, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90608, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90609, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90610, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 9, 
+        "id": 90611, 
+        "name": "灵动"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90701, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90702, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90703, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 9, 
+        "id": 90704, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90705, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90706, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90707, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 9, 
+        "id": 90708, 
+        "name": "惑言"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100101, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100102, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100103, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100104, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100105, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100106, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100107, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100108, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100109, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100110, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 10, 
+        "id": 100111, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100201, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100202, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100203, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100204, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100205, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100206, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100207, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100208, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100209, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100210, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 10, 
+        "id": 100211, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100301, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100302, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100303, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100304, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100305, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100306, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 10, 
+        "id": 100307, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100401, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100402, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100403, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100404, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 10, 
+        "id": 100405, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100406, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100407, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100408, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100409, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100501, 
+        "name": "选锋"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100502, 
+        "name": "选锋"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100503, 
+        "name": "选锋"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100504, 
+        "name": "选锋"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100505, 
+        "name": "选锋"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100506, 
+        "name": "选锋"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100507, 
+        "name": "选锋"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100508, 
+        "name": "选锋"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100509, 
+        "name": "选锋"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100510, 
+        "name": "选锋"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 10, 
+        "id": 100511, 
+        "name": "选锋"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100601, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100602, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100603, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100604, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100605, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100606, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100607, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100608, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100609, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 10, 
+        "id": 100610, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 10, 
+        "id": 100611, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110101, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110102, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110103, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110104, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110105, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110106, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110107, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110108, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110109, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110110, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 11, 
+        "id": 110111, 
+        "name": "济世"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110201, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110202, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110203, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110204, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110205, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110206, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110207, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110208, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110209, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110210, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 11, 
+        "id": 110211, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110301, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110302, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110303, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110304, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110305, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110306, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 11, 
+        "id": 110307, 
+        "name": "不屈"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110401, 
+        "name": "不懈"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110402, 
+        "name": "不懈"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110403, 
+        "name": "不懈"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110404, 
+        "name": "不懈"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110405, 
+        "name": "不懈"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110406, 
+        "name": "不懈"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 11, 
+        "id": 110407, 
+        "name": "不懈"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110501, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110502, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110503, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110504, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110505, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110506, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110507, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110508, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110509, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110510, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 11, 
+        "id": 110511, 
+        "name": "威势"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110601, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110602, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110603, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110604, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110605, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110606, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110607, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110608, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110609, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 11, 
+        "id": 110610, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 11, 
+        "id": 110611, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120101, 
+        "name": "商盈"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120102, 
+        "name": "商盈"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120103, 
+        "name": "商盈"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120104, 
+        "name": "商盈"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120105, 
+        "name": "商盈"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120106, 
+        "name": "商盈"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120107, 
+        "name": "商盈"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120108, 
+        "name": "商盈"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120109, 
+        "name": "商盈"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120110, 
+        "name": "商盈"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 12, 
+        "id": 120111, 
+        "name": "商盈"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120201, 
+        "name": "税丰"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120202, 
+        "name": "税丰"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120203, 
+        "name": "税丰"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120204, 
+        "name": "税丰"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120205, 
+        "name": "税丰"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120206, 
+        "name": "税丰"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 12, 
+        "id": 120207, 
+        "name": "税丰"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120301, 
+        "name": "富庶"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120302, 
+        "name": "富庶"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120303, 
+        "name": "富庶"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120304, 
+        "name": "富庶"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120305, 
+        "name": "富庶"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120306, 
+        "name": "富庶"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120307, 
+        "name": "富庶"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120308, 
+        "name": "富庶"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120309, 
+        "name": "富庶"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120310, 
+        "name": "富庶"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 12, 
+        "id": 120311, 
+        "name": "富庶"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120401, 
+        "name": "采伐"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120402, 
+        "name": "采伐"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120403, 
+        "name": "采伐"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120404, 
+        "name": "采伐"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120405, 
+        "name": "采伐"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120406, 
+        "name": "采伐"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120407, 
+        "name": "采伐"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120408, 
+        "name": "采伐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120409, 
+        "name": "采伐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120410, 
+        "name": "采伐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 12, 
+        "id": 120411, 
+        "name": "采伐"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120501, 
+        "name": "植垦"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120502, 
+        "name": "植垦"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120503, 
+        "name": "植垦"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120504, 
+        "name": "植垦"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120505, 
+        "name": "植垦"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120506, 
+        "name": "植垦"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120507, 
+        "name": "植垦"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120508, 
+        "name": "植垦"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120509, 
+        "name": "植垦"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120510, 
+        "name": "植垦"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 12, 
+        "id": 120511, 
+        "name": "植垦"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120601, 
+        "name": "取衡"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120602, 
+        "name": "取衡"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120603, 
+        "name": "取衡"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120604, 
+        "name": "取衡"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120605, 
+        "name": "取衡"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120606, 
+        "name": "取衡"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120607, 
+        "name": "取衡"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120608, 
+        "name": "取衡"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120609, 
+        "name": "取衡"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 12, 
+        "id": 120610, 
+        "name": "取衡"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 12, 
+        "id": 120611, 
+        "name": "取衡"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130101, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130102, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130103, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130104, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130105, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130106, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130107, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130108, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130109, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130110, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 13, 
+        "id": 130111, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130201, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130202, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130203, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130204, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130205, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130206, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130207, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130208, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130209, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130210, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 13, 
+        "id": 130211, 
+        "name": "戒备"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130301, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130302, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130303, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130304, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130305, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130306, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 13, 
+        "id": 130307, 
+        "name": "机敏"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130401, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130402, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130403, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130404, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130405, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130406, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130407, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130408, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130409, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130410, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 13, 
+        "id": 130411, 
+        "name": "熟虑"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130501, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130502, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130503, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130504, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130505, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130506, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130507, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130508, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130509, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130510, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 13, 
+        "id": 130511, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130601, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130602, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130603, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130604, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130605, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130606, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130607, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130608, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130609, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 13, 
+        "id": 130610, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 13, 
+        "id": 130611, 
+        "name": "仁心"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140101, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140102, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140103, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140104, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140105, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140106, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140107, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140108, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140109, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140110, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 14, 
+        "id": 140111, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140201, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140202, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140203, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140204, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140205, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140206, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 14, 
+        "id": 140207, 
+        "name": "奔袭"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140301, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140302, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140303, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140304, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140305, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140306, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140307, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140308, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140309, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140310, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 14, 
+        "id": 140311, 
+        "name": "蓄锐"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140401, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140402, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140403, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140404, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140405, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140406, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140407, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140408, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140409, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140410, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 14, 
+        "id": 140411, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140501, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140502, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140503, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140504, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140505, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140506, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140507, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140508, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140509, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140510, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 14, 
+        "id": 140511, 
+        "name": "无畏"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140601, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140602, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140603, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140604, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 14, 
+        "id": 140605, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140606, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140607, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140608, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 14, 
+        "id": 140609, 
+        "name": "坚毅"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150101, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150102, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150103, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150104, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150105, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150106, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150107, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150108, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150109, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150110, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 15, 
+        "id": 150111, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150201, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150202, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150203, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150204, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150205, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150206, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150207, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150208, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150209, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150210, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 15, 
+        "id": 150211, 
+        "name": "坚忍"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150301, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150302, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150303, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150304, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150305, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150306, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150307, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150401, 
+        "name": "不懈"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150402, 
+        "name": "不懈"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150403, 
+        "name": "不懈"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150404, 
+        "name": "不懈"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150405, 
+        "name": "不懈"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150406, 
+        "name": "不懈"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 15, 
+        "id": 150407, 
+        "name": "不懈"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150501, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150502, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150503, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150504, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150505, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150506, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 15, 
+        "id": 150507, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150601, 
+        "name": "善战"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150602, 
+        "name": "善战"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150603, 
+        "name": "善战"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150604, 
+        "name": "善战"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 15, 
+        "id": 150605, 
+        "name": "善战"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160101, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160102, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160103, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160104, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160105, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160106, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160107, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160108, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160109, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160110, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 16, 
+        "id": 160111, 
+        "name": "骁锐"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160201, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160202, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160203, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160204, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160205, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160206, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160207, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160208, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160209, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160210, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 16, 
+        "id": 160211, 
+        "name": "破敌"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160301, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160302, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160303, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160304, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160305, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160306, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160307, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160308, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160309, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160310, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 16, 
+        "id": 160311, 
+        "name": "陷阵"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160401, 
+        "name": "强击"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160402, 
+        "name": "强击"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160403, 
+        "name": "强击"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160404, 
+        "name": "强击"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 16, 
+        "id": 160405, 
+        "name": "强击"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160406, 
+        "name": "强击"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160407, 
+        "name": "强击"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160408, 
+        "name": "强击"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160409, 
+        "name": "强击"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160501, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160502, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160503, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160504, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160505, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160506, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 16, 
+        "id": 160507, 
+        "name": "清毅"
+    }, 
+    {
+        "quality": 1, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160601, 
+        "name": "藏锋"
+    }, 
+    {
+        "quality": 2, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160602, 
+        "name": "藏锋"
+    }, 
+    {
+        "quality": 3, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160603, 
+        "name": "藏锋"
+    }, 
+    {
+        "quality": 4, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160604, 
+        "name": "藏锋"
+    }, 
+    {
+        "quality": 5, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160605, 
+        "name": "藏锋"
+    }, 
+    {
+        "quality": 6, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160606, 
+        "name": "藏锋"
+    }, 
+    {
+        "quality": 7, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160607, 
+        "name": "藏锋"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160608, 
+        "name": "藏锋"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160609, 
+        "name": "藏锋"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 16, 
+        "id": 160610, 
+        "name": "藏锋"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 16, 
+        "id": 160611, 
+        "name": "藏锋"
+    }, 
+    {
+        "quality": 8, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150308, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150309, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 0, 
+        "gear_type": 15, 
+        "id": 150310, 
+        "name": "天资"
+    }, 
+    {
+        "quality": 9, 
+        "advance": 1, 
+        "gear_type": 15, 
+        "id": 150311, 
+        "name": "天资"
+    }
+]

@@ -1,0 +1,1306 @@
+[
+    {
+        "name": "桑木弓", 
+        "gear_kinds": "4", 
+        "is_season": 0, 
+        "gear_id": 1001, 
+        "phase": 1, 
+        "gear_type": 2
+    }, 
+    {
+        "name": "犀角弓", 
+        "gear_kinds": "4", 
+        "is_season": 0, 
+        "gear_id": 1002, 
+        "phase": 2, 
+        "gear_type": 2
+    }, 
+    {
+        "name": "彤素", 
+        "gear_kinds": "4", 
+        "is_season": 0, 
+        "gear_id": 1003, 
+        "phase": 3, 
+        "gear_type": 2
+    }, 
+    {
+        "name": "钢枪", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1007, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "点钢枪", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1008, 
+        "phase": 2, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "狰角枪", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1009, 
+        "phase": 3, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "铁槊", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1010, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "精钢槊", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1011, 
+        "phase": 2, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "屈卢", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1012, 
+        "phase": 3, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "黑铁戟刀", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1013, 
+        "phase": 1, 
+        "gear_type": 2
+    }, 
+    {
+        "name": "新月戟刀", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1014, 
+        "phase": 2, 
+        "gear_type": 2
+    }, 
+    {
+        "name": "冥山勾月", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1015, 
+        "phase": 3, 
+        "gear_type": 2
+    }, 
+    {
+        "name": "精铁戟", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1016, 
+        "phase": 1, 
+        "gear_type": 2
+    }, 
+    {
+        "name": "玄天戟", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1017, 
+        "phase": 2, 
+        "gear_type": 2
+    }, 
+    {
+        "name": "惊鲵", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1018, 
+        "phase": 3, 
+        "gear_type": 2
+    }, 
+    {
+        "name": "铁钺", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1019, 
+        "phase": 1, 
+        "gear_type": 2
+    }, 
+    {
+        "name": "大柯斧", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1020, 
+        "phase": 2, 
+        "gear_type": 2
+    }, 
+    {
+        "name": "真刚", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1021, 
+        "phase": 3, 
+        "gear_type": 2
+    }, 
+    {
+        "name": "双刃斧", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1022, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "宿铁斧", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1023, 
+        "phase": 2, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "戚", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1024, 
+        "phase": 3, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "子母刀", 
+        "gear_kinds": "2", 
+        "is_season": 0, 
+        "gear_id": 1025, 
+        "phase": 1, 
+        "gear_type": 3
+    }, 
+    {
+        "name": "两仪刀", 
+        "gear_kinds": "2", 
+        "is_season": 0, 
+        "gear_id": 1026, 
+        "phase": 2, 
+        "gear_type": 3
+    }, 
+    {
+        "name": "别鸣", 
+        "gear_kinds": "2", 
+        "is_season": 0, 
+        "gear_id": 1027, 
+        "phase": 3, 
+        "gear_type": 3
+    }, 
+    {
+        "name": "环首刀", 
+        "gear_kinds": "2", 
+        "is_season": 0, 
+        "gear_id": 1028, 
+        "phase": 1, 
+        "gear_type": 4
+    }, 
+    {
+        "name": "斜谷环首刀", 
+        "gear_kinds": "2", 
+        "is_season": 0, 
+        "gear_id": 1029, 
+        "phase": 2, 
+        "gear_type": 4
+    }, 
+    {
+        "name": "铭鸿", 
+        "gear_kinds": "2", 
+        "is_season": 0, 
+        "gear_id": 1030, 
+        "phase": 3, 
+        "gear_type": 4
+    }, 
+    {
+        "name": "九环刀", 
+        "gear_kinds": "2", 
+        "is_season": 0, 
+        "gear_id": 1031, 
+        "phase": 1, 
+        "gear_type": 4
+    }, 
+    {
+        "name": "乌金九环刀", 
+        "gear_kinds": "2", 
+        "is_season": 0, 
+        "gear_id": 1032, 
+        "phase": 2, 
+        "gear_type": 4
+    }, 
+    {
+        "name": "锟铻", 
+        "gear_kinds": "2", 
+        "is_season": 0, 
+        "gear_id": 1033, 
+        "phase": 3, 
+        "gear_type": 4
+    }, 
+    {
+        "name": "凤嘴刀", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1034, 
+        "phase": 1, 
+        "gear_type": 4
+    }, 
+    {
+        "name": "回火偃月刀", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1035, 
+        "phase": 2, 
+        "gear_type": 4
+    }, 
+    {
+        "name": "悬翦", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1036, 
+        "phase": 3, 
+        "gear_type": 4
+    }, 
+    {
+        "name": "双股剑", 
+        "gear_kinds": "1", 
+        "is_season": 0, 
+        "gear_id": 1040, 
+        "phase": 1, 
+        "gear_type": 5
+    }, 
+    {
+        "name": "寒淬双股剑", 
+        "gear_kinds": "1", 
+        "is_season": 0, 
+        "gear_id": 1041, 
+        "phase": 2, 
+        "gear_type": 5
+    }, 
+    {
+        "name": "旌阳万仞", 
+        "gear_kinds": "1", 
+        "is_season": 0, 
+        "gear_id": 1042, 
+        "phase": 3, 
+        "gear_type": 5
+    }, 
+    {
+        "name": "玄铁剑", 
+        "gear_kinds": "1", 
+        "is_season": 0, 
+        "gear_id": 1043, 
+        "phase": 1, 
+        "gear_type": 5
+    }, 
+    {
+        "name": "随侯剑", 
+        "gear_kinds": "1", 
+        "is_season": 0, 
+        "gear_id": 1044, 
+        "phase": 2, 
+        "gear_type": 5
+    }, 
+    {
+        "name": "承影", 
+        "gear_kinds": "1", 
+        "is_season": 0, 
+        "gear_id": 1045, 
+        "phase": 3, 
+        "gear_type": 5
+    }, 
+    {
+        "name": "铁首锤", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1046, 
+        "phase": 1, 
+        "gear_type": 3
+    }, 
+    {
+        "name": "八楞镔铁锤", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1047, 
+        "phase": 2, 
+        "gear_type": 3
+    }, 
+    {
+        "name": "博浪", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1048, 
+        "phase": 3, 
+        "gear_type": 3
+    }, 
+    {
+        "name": "白羽扇", 
+        "gear_kinds": "5", 
+        "is_season": 0, 
+        "gear_id": 1049, 
+        "phase": 1, 
+        "gear_type": 5
+    }, 
+    {
+        "name": "雕翎扇", 
+        "gear_kinds": "5", 
+        "is_season": 0, 
+        "gear_id": 1050, 
+        "phase": 2, 
+        "gear_type": 5
+    }, 
+    {
+        "name": "游飘", 
+        "gear_kinds": "5", 
+        "is_season": 0, 
+        "gear_id": 1051, 
+        "phase": 3, 
+        "gear_type": 5
+    }, 
+    {
+        "name": "棕竹扇", 
+        "gear_kinds": "5", 
+        "is_season": 0, 
+        "gear_id": 1052, 
+        "phase": 1, 
+        "gear_type": 3
+    }, 
+    {
+        "name": "九华扇", 
+        "gear_kinds": "5", 
+        "is_season": 0, 
+        "gear_id": 1053, 
+        "phase": 2, 
+        "gear_type": 3
+    }, 
+    {
+        "name": "仁风", 
+        "gear_kinds": "5", 
+        "is_season": 0, 
+        "gear_id": 1054, 
+        "phase": 3, 
+        "gear_type": 3
+    }, 
+    {
+        "name": "铁匕首", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1055, 
+        "phase": 1, 
+        "gear_type": 4
+    }, 
+    {
+        "name": "寒金匕首", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1056, 
+        "phase": 2, 
+        "gear_type": 4
+    }, 
+    {
+        "name": "徐氏匕首", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1057, 
+        "phase": 3, 
+        "gear_type": 4
+    }, 
+    {
+        "name": "劲弩", 
+        "gear_kinds": "4", 
+        "is_season": 0, 
+        "gear_id": 1058, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "枣木赤弩", 
+        "gear_kinds": "4", 
+        "is_season": 0, 
+        "gear_id": 1059, 
+        "phase": 2, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "少府", 
+        "gear_kinds": "4", 
+        "is_season": 0, 
+        "gear_id": 1060, 
+        "phase": 3, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "三尖刀", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1061, 
+        "phase": 1, 
+        "gear_type": 6
+    }, 
+    {
+        "name": "赤铅三尖刀", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1062, 
+        "phase": 2, 
+        "gear_type": 6
+    }, 
+    {
+        "name": "掩日", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1063, 
+        "phase": 3, 
+        "gear_type": 6
+    }, 
+    {
+        "name": "貊弓", 
+        "gear_kinds": "4", 
+        "is_season": 0, 
+        "gear_id": 1064, 
+        "phase": 1, 
+        "gear_type": 6
+    }, 
+    {
+        "name": "兽皮弓", 
+        "gear_kinds": "4", 
+        "is_season": 0, 
+        "gear_id": 1065, 
+        "phase": 2, 
+        "gear_type": 6
+    }, 
+    {
+        "name": "乌号", 
+        "gear_kinds": "4", 
+        "is_season": 0, 
+        "gear_id": 1066, 
+        "phase": 3, 
+        "gear_type": 6
+    }, 
+    {
+        "name": "短戟 ", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1070, 
+        "phase": 1, 
+        "gear_type": 7
+    }, 
+    {
+        "name": "玄头双戟", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1071, 
+        "phase": 2, 
+        "gear_type": 7
+    }, 
+    {
+        "name": "大将", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1072, 
+        "phase": 3, 
+        "gear_type": 7
+    }, 
+    {
+        "name": "砍刀", 
+        "gear_kinds": "2", 
+        "is_season": 0, 
+        "gear_id": 1073, 
+        "phase": 1, 
+        "gear_type": 7
+    }, 
+    {
+        "name": "赤铜刀", 
+        "gear_kinds": "2", 
+        "is_season": 0, 
+        "gear_id": 1074, 
+        "phase": 2, 
+        "gear_type": 7
+    }, 
+    {
+        "name": "泰阿", 
+        "gear_kinds": "2", 
+        "is_season": 0, 
+        "gear_id": 1075, 
+        "phase": 3, 
+        "gear_type": 7
+    }, 
+    {
+        "name": "斩马刀", 
+        "gear_kinds": "2", 
+        "is_season": 0, 
+        "gear_id": 1076, 
+        "phase": 1, 
+        "gear_type": 8
+    }, 
+    {
+        "name": "金缕斩马刀", 
+        "gear_kinds": "2", 
+        "is_season": 0, 
+        "gear_id": 1077, 
+        "phase": 2, 
+        "gear_type": 8
+    }, 
+    {
+        "name": "大橹", 
+        "gear_kinds": "2", 
+        "is_season": 0, 
+        "gear_id": 1078, 
+        "phase": 3, 
+        "gear_type": 8
+    }, 
+    {
+        "name": "链锤", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1079, 
+        "phase": 1, 
+        "gear_type": 9
+    }, 
+    {
+        "name": "流星锤", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1080, 
+        "phase": 2, 
+        "gear_type": 9
+    }, 
+    {
+        "name": "千钧", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1081, 
+        "phase": 3, 
+        "gear_type": 9
+    }, 
+    {
+        "name": "马弓", 
+        "gear_kinds": "4", 
+        "is_season": 0, 
+        "gear_id": 1082, 
+        "phase": 1, 
+        "gear_type": 6
+    }, 
+    {
+        "name": "百石弓", 
+        "gear_kinds": "4", 
+        "is_season": 0, 
+        "gear_id": 1083, 
+        "phase": 2, 
+        "gear_type": 6
+    }, 
+    {
+        "name": "钜黍", 
+        "gear_kinds": "4", 
+        "is_season": 0, 
+        "gear_id": 1084, 
+        "phase": 3, 
+        "gear_type": 6
+    }, 
+    {
+        "name": "钢矛", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1085, 
+        "phase": 1, 
+        "gear_type": 6
+    }, 
+    {
+        "name": "蛇矛", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1086, 
+        "phase": 2, 
+        "gear_type": 6
+    }, 
+    {
+        "name": "螣蛇", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1087, 
+        "phase": 3, 
+        "gear_type": 6
+    }, 
+    {
+        "name": "两刃匕首", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1088, 
+        "phase": 1, 
+        "gear_type": 10
+    }, 
+    {
+        "name": "龙纹匕首", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1089, 
+        "phase": 2, 
+        "gear_type": 10
+    }, 
+    {
+        "name": "龙鳞", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1090, 
+        "phase": 3, 
+        "gear_type": 10
+    }, 
+    {
+        "name": "板斧", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1091, 
+        "phase": 1, 
+        "gear_type": 10
+    }, 
+    {
+        "name": "宣花斧", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1092, 
+        "phase": 2, 
+        "gear_type": 10
+    }, 
+    {
+        "name": "貅猊", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1093, 
+        "phase": 3, 
+        "gear_type": 10
+    }, 
+    {
+        "name": "白团扇", 
+        "gear_kinds": "5", 
+        "is_season": 0, 
+        "gear_id": 1094, 
+        "phase": 1, 
+        "gear_type": 8
+    }, 
+    {
+        "name": "碧纱", 
+        "gear_kinds": "5", 
+        "is_season": 0, 
+        "gear_id": 1095, 
+        "phase": 2, 
+        "gear_type": 8
+    }, 
+    {
+        "name": "比翼", 
+        "gear_kinds": "5", 
+        "is_season": 0, 
+        "gear_id": 1096, 
+        "phase": 3, 
+        "gear_type": 8
+    }, 
+    {
+        "name": "绒扇", 
+        "gear_kinds": "5", 
+        "is_season": 0, 
+        "gear_id": 1097, 
+        "phase": 1, 
+        "gear_type": 8
+    }, 
+    {
+        "name": "聚头扇", 
+        "gear_kinds": "5", 
+        "is_season": 0, 
+        "gear_id": 1098, 
+        "phase": 2, 
+        "gear_type": 8
+    }, 
+    {
+        "name": "障日", 
+        "gear_kinds": "5", 
+        "is_season": 0, 
+        "gear_id": 1099, 
+        "phase": 3, 
+        "gear_type": 8
+    }, 
+    {
+        "name": "短弩", 
+        "gear_kinds": "4", 
+        "is_season": 0, 
+        "gear_id": 1100, 
+        "phase": 1, 
+        "gear_type": 10
+    }, 
+    {
+        "name": "连弩", 
+        "gear_kinds": "4", 
+        "is_season": 0, 
+        "gear_id": 1101, 
+        "phase": 2, 
+        "gear_type": 10
+    }, 
+    {
+        "name": "元戎", 
+        "gear_kinds": "4", 
+        "is_season": 0, 
+        "gear_id": 1102, 
+        "phase": 3, 
+        "gear_type": 10
+    }, 
+    {
+        "name": "臂张", 
+        "gear_kinds": "4", 
+        "is_season": 0, 
+        "gear_id": 1103, 
+        "phase": 1, 
+        "gear_type": 10
+    }, 
+    {
+        "name": "踏张", 
+        "gear_kinds": "4", 
+        "is_season": 0, 
+        "gear_id": 1104, 
+        "phase": 2, 
+        "gear_type": 10
+    }, 
+    {
+        "name": "神锋", 
+        "gear_kinds": "4", 
+        "is_season": 0, 
+        "gear_id": 1105, 
+        "phase": 3, 
+        "gear_type": 10
+    }, 
+    {
+        "name": "钢刀", 
+        "gear_kinds": "2", 
+        "is_season": 0, 
+        "gear_id": 1106, 
+        "phase": 1, 
+        "gear_type": 11
+    }, 
+    {
+        "name": "百炼钢刀", 
+        "gear_kinds": "2", 
+        "is_season": 0, 
+        "gear_id": 1107, 
+        "phase": 2, 
+        "gear_type": 11
+    }, 
+    {
+        "name": "沧海", 
+        "gear_kinds": "2", 
+        "is_season": 0, 
+        "gear_id": 1108, 
+        "phase": 3, 
+        "gear_type": 11
+    }, 
+    {
+        "name": "铁剑", 
+        "gear_kinds": "1", 
+        "is_season": 0, 
+        "gear_id": 1109, 
+        "phase": 1, 
+        "gear_type": 11
+    }, 
+    {
+        "name": "精铁剑", 
+        "gear_kinds": "1", 
+        "is_season": 0, 
+        "gear_id": 1110, 
+        "phase": 2, 
+        "gear_type": 11
+    }, 
+    {
+        "name": "星汉", 
+        "gear_kinds": "1", 
+        "is_season": 0, 
+        "gear_id": 1111, 
+        "phase": 3, 
+        "gear_type": 11
+    }, 
+    {
+        "name": "熨斗", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1118, 
+        "phase": 1, 
+        "gear_type": 12
+    }, 
+    {
+        "name": "陶火斗", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1119, 
+        "phase": 2, 
+        "gear_type": 12
+    }, 
+    {
+        "name": "天禄", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1120, 
+        "phase": 3, 
+        "gear_type": 12
+    }, 
+    {
+        "name": "瓦当", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1115, 
+        "phase": 1, 
+        "gear_type": 12
+    }, 
+    {
+        "name": "花头筒瓦", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1116, 
+        "phase": 2, 
+        "gear_type": 12
+    }, 
+    {
+        "name": "大吉", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1117, 
+        "phase": 3, 
+        "gear_type": 12
+    }, 
+    {
+        "name": "铜镜", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1112, 
+        "phase": 1, 
+        "gear_type": 6
+    }, 
+    {
+        "name": "铭文镜", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1113, 
+        "phase": 2, 
+        "gear_type": 6
+    }, 
+    {
+        "name": "位至三公", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1114, 
+        "phase": 3, 
+        "gear_type": 6
+    }, 
+    {
+        "name": "木鸠车", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1121, 
+        "phase": 1, 
+        "gear_type": 6
+    }, 
+    {
+        "name": "陶鸠车", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1122, 
+        "phase": 2, 
+        "gear_type": 6
+    }, 
+    {
+        "name": "金鸠", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1123, 
+        "phase": 3, 
+        "gear_type": 6
+    }, 
+    {
+        "name": "县令印", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4001, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "郡丞印", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4002, 
+        "phase": 2, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "威虏将军印", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4003, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "四安将军印", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4004, 
+        "phase": 2, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "裨将军印", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4005, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "校尉印", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4006, 
+        "phase": 2, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "王仆", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4007, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "干阳", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4008, 
+        "phase": 2, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "中护军印", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4009, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "都督印", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4010, 
+        "phase": 2, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "九卿私印", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4011, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "三公私印", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4012, 
+        "phase": 2, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "司农印", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4013, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "相印", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4014, 
+        "phase": 2, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "传国玉玺", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4015, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "新郪兵符", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4021, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "阳陵兵符", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4022, 
+        "phase": 2, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "东郡兵符", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4023, 
+        "phase": 3, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "九州兵符", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4024, 
+        "phase": 4, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "汉节", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4032, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "黄钺", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4034, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "黄绶", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4041, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "青绶", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4042, 
+        "phase": 2, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "紫绶", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4043, 
+        "phase": 3, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "绿绶", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4044, 
+        "phase": 4, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "檄书", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4051, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "羽檄", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4052, 
+        "phase": 2, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "县令兵符", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4053, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "郡守兵符", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4054, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "刺史兵符", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4055, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "禁卫兵符", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 4056, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "异域弯刀", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 5001, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "鱼啄", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 5031, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "桃木剑", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 5051, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "夜明珠", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 5121, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "罗绮香囊", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 5131, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "玉圭", 
+        "gear_kinds": "", 
+        "is_season": 1, 
+        "gear_id": 5141, 
+        "phase": 1, 
+        "gear_type": 1
+    }, 
+    {
+        "name": "粗铁钺", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1124, 
+        "phase": 1, 
+        "gear_type": 14
+    }, 
+    {
+        "name": "坚铁钺", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1125, 
+        "phase": 2, 
+        "gear_type": 14
+    }, 
+    {
+        "name": "山君", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1126, 
+        "phase": 3, 
+        "gear_type": 14
+    }, 
+    {
+        "name": "木栻盘", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1127, 
+        "phase": 1, 
+        "gear_type": 13
+    }, 
+    {
+        "name": "石栻盘", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1128, 
+        "phase": 2, 
+        "gear_type": 13
+    }, 
+    {
+        "name": "天问", 
+        "gear_kinds": "6", 
+        "is_season": 0, 
+        "gear_id": 1129, 
+        "phase": 3, 
+        "gear_type": 13
+    }, 
+    {
+        "name": "短匕首", 
+        "gear_kinds": "1", 
+        "is_season": 0, 
+        "gear_id": 1130, 
+        "phase": 1, 
+        "gear_type": 15
+    }, 
+    {
+        "name": "雕纹匕首", 
+        "gear_kinds": "1", 
+        "is_season": 0, 
+        "gear_id": 1131, 
+        "phase": 2, 
+        "gear_type": 15
+    }, 
+    {
+        "name": "镂影", 
+        "gear_kinds": "1", 
+        "is_season": 0, 
+        "gear_id": 1132, 
+        "phase": 3, 
+        "gear_type": 15
+    }, 
+    {
+        "name": "粗铁戟", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1133, 
+        "phase": 1, 
+        "gear_type": 16
+    }, 
+    {
+        "name": "坚铁戟", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1134, 
+        "phase": 2, 
+        "gear_type": 16
+    }, 
+    {
+        "name": "奋髯", 
+        "gear_kinds": "3", 
+        "is_season": 0, 
+        "gear_id": 1135, 
+        "phase": 3, 
+        "gear_type": 16
+    }
+]

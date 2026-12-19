@@ -1,0 +1,381 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="Pragma" content="no-cache">
+<meta http-equiv="Expires" content="0">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=yes,maximum-scale=5,viewport-fit=cover">
+<meta name="theme-color" content="#0f1116">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="率土战报">
+<meta name="format-detection" content="telephone=no">
+<title>率土战报</title><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0f1116;color:#d8dbe0;font:14px/1.6 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;padding:10px;
+  padding-top:calc(10px + env(safe-area-inset-top));
+  padding-bottom:calc(10px + env(safe-area-inset-bottom));
+  padding-left:calc(10px + env(safe-area-inset-left));
+  padding-right:calc(10px + env(safe-area-inset-right));
+  -webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+body.wide{padding:6px}
+h1{font-size:17px;color:#e8c37a}
+.sub{font-size:12px;color:#6b7280;display:inline-block;white-space:nowrap}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:12px;flex-wrap:wrap;
+  padding-bottom:10px;border-bottom:1px solid #1e222b;width:100%}
+.brand{display:flex;align-items:baseline;gap:10px;flex:0 1 auto;min-width:0;
+  flex-wrap:nowrap;overflow:hidden}
+.brand h1{white-space:nowrap;flex:0 0 auto}
+.nav{display:flex;gap:6px;background:#161920;border:1px solid #262a35;border-radius:8px;padding:3px}
+.nav .btn{border:none;background:transparent;border-radius:6px;padding:5px 14px}
+.nav .btn.on{background:#2f4a63;color:#bfe0ff}
+#dm{margin-left:auto}
+.btn{background:#232833;border:1px solid #333a47;color:#9aa3b2;border-radius:6px;padding:6px 12px;font-size:13px;cursor:pointer}
+.btn.on{background:#2f4a63;border-color:#4a7ba8;color:#bfe0ff}
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:12px}
+.card{background:#1b1e26;border:1px solid #262a34;border-radius:7px;padding:9px 6px;text-align:center}
+.card .v{font-size:19px;font-weight:700;color:#e8c37a}
+.card .k{font-size:11px;color:#6b7280;margin-top:1px}
+.bar{display:flex;gap:8px;margin-bottom:12px;align-items:stretch;width:100%}
+input,select{background:#1b1e26;border:1px solid #2c313c;color:#d8dbe0;border-radius:6px;
+  padding:0 11px;height:38px;font-size:14px;outline:none;box-sizing:border-box}
+input{flex:1;min-width:90px}
+select{flex:0 0 auto;min-width:110px}
+#q{flex:1 1 auto;min-width:200px}
+#tq,#cq{flex:1 1 auto;min-width:220px}
+.chk{display:inline-flex;align-items:center;justify-content:center;gap:7px;flex:0 0 auto;
+  background:#1b1e26;border:1px solid #2c313c;border-radius:6px;height:38px;
+  padding:0 14px;font-size:13px;color:#9aa3b2;cursor:pointer;white-space:nowrap;box-sizing:border-box}
+.chk input{width:15px;height:15px;min-width:0;max-width:15px;padding:0;margin:0;flex:0 0 auto;box-sizing:border-box;accent-color:#4a7ba8;cursor:pointer}
+.chk span{line-height:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(580px,1fr));gap:14px;align-items:start}
+body.wide .grid{grid-template-columns:repeat(auto-fill,minmax(540px,1fr));gap:12px}
+.rp{background:#161920;border:1px solid #262a35;border-radius:10px;overflow:hidden}
+.hd{display:flex;align-items:center;gap:8px;padding:7px 12px;background:#1b1e26;font-size:12px}
+.tag{font-size:11px;padding:2px 8px;border-radius:4px;font-weight:700}
+.win{background:#1f3a24;color:#5fd47a}.lose{background:#3a1f22;color:#e06464}
+.mid{background:#33301c;color:#d4b95f}.unk{background:#262a34;color:#8b93a1}
+.tm{margin-left:auto;color:#6b7280}
+.names{display:flex;align-items:center;gap:10px;padding:11px 12px;border-bottom:1px solid #1d2028;font-size:15px;font-weight:700}
+.names .a{color:#7fb2ff;flex:1;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.names .d{color:#ff9b7f;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.names .v{color:#3d434f;font-size:11px;font-weight:400;flex-shrink:0}
+.duel{display:flex;align-items:stretch}
+.sd{flex:1;min-width:0;padding:11px 15px}
+.sd+.sd{border-left:1px solid #262a35}
+.slab{font-size:11px;color:#7b8494;margin-bottom:9px;font-weight:600}
+.hr{display:flex;gap:11px;margin-bottom:14px;align-items:flex-start}
+.hr:last-child{margin-bottom:2px}
+.av{width:52px;height:52px;border-radius:8px;object-fit:cover;background:#2a2f3a;flex-shrink:0;image-rendering:-webkit-optimize-contrast}
+.avp{width:52px;height:52px;border-radius:8px;background:#2a2f3a;display:flex;align-items:center;justify-content:center;color:#4b5160;font-size:17px;flex-shrink:0}
+.bd{min-width:0;flex:1}
+.r1{display:flex;align-items:baseline;gap:5px;white-space:nowrap;overflow:hidden}
+.nm{font-size:15px;font-weight:700;overflow:hidden;text-overflow:ellipsis}
+.q5{color:#e8b84b}.q4{color:#b078e0}.q3{color:#4f9fe0}.q2{color:#5f9e6b}.q1{color:#8b93a1}
+.rd{font-size:10px;color:#e05c5c;letter-spacing:-1px;flex-shrink:0;font-weight:700}
+.pos{font-size:11px;color:#a8b2c1;flex-shrink:0;background:#232833;padding:1px 6px;border-radius:3px}
+.r2{font-size:12.5px;color:#9aa3b2;margin-top:4px;line-height:1.6}
+.r2b{margin-top:2px;font-size:11px;color:#8b949e;letter-spacing:.2px}
+.r2b .wd{color:#e3a857;font-weight:600}
+.r2b .dd{color:#e06464;font-weight:600}
+.r2 .t{color:#5fa9d4;font-weight:700}
+.r2 .hp{color:#dfe4ec;font-weight:700}
+.r2 .fl{color:#e06464;font-weight:700}
+.r3{font-size:12.5px;margin-top:4px;line-height:1.6}
+.r3 .g{color:#ffe08a;font-weight:700;background:#3d2e12;padding:1px 7px;border-radius:4px;
+  border:1px solid #6b5320;display:inline-block;line-height:1.5}
+.r3 .f{color:#7fe0a8;font-weight:800;background:#12331f;padding:1px 7px;border-radius:4px;
+  border:1px solid #1f6b3a;display:inline-block;line-height:1.5;margin-left:4px}
+.r4{font-size:13.5px;color:#9fd3ff;margin-top:5px;line-height:1.6;font-weight:600;letter-spacing:.2px}
+.r4 span{color:#6f7a8a;font-weight:400}
+.xy{color:#f5c542;font-weight:700;font-size:13px;letter-spacing:.5px;background:#2a2416;padding:1px 7px;border-radius:4px}
+.dup{color:#8b93a1;font-size:11px;font-weight:700;background:#23262f;padding:1px 6px;border-radius:4px;margin-left:2px}
+.r3 .f em{color:#c9a86a;font-style:normal;font-size:10px}
+.r3 .f b{color:#ffd75e;font-weight:800;font-size:13px}
+.none{text-align:center;color:#4b5160;padding:30px 0;font-size:14px}
+
+@media (max-width:700px){
+  .top{gap:8px}
+  .brand{flex:1 0 100%}
+  .brand .sub{font-size:11px;overflow:hidden;text-overflow:ellipsis}
+  .nav{flex:1 1 auto;justify-content:center}
+  .nav .btn{padding:5px 10px;font-size:12px}
+  #dm{flex:0 0 auto;font-size:12px;padding:5px 10px}
+}
+.pl{background:#161920;border:1px solid #262a35;border-radius:10px;margin-bottom:14px;overflow:hidden}
+.plh{display:flex;align-items:center;gap:10px;padding:12px 16px;background:#1b1e26;cursor:pointer}
+.pln{font-size:15px;font-weight:700;color:#e8c37a}
+.pli{font-size:11px;color:#6b7280}
+.plc{margin-left:auto;font-size:11px;color:#8b93a1}
+.tm1{padding:12px 16px;border-top:1px solid #23262f}
+.tm2{display:flex;justify-content:space-between;font-size:12px;color:#7b8494;margin-bottom:10px}
+.tm2 b{color:#9fd3ff;font-size:13px}
+.mem{background:#1c2029;border-radius:7px;padding:10px 12px;margin-bottom:10px}
+.mem:last-child{margin-bottom:0}
+</style></head><body>
+<div class="top">
+  <div class="brand"><h1>率土战报</h1><span class="sub" id="sub"></span></div>
+  <div class="nav">
+    <button class="btn on" id="tabR" data-tab="r">战报</button>
+    <button class="btn" id="tabT" data-tab="t">队伍查询</button>
+    <button class="btn" id="tabC" data-tab="c">阵容反查</button>
+  </div>
+  <button class="btn ghost" id="dm">桌面布局</button>
+</div>
+
+<div id="panelR">
+  <div class="cards" id="cards"></div>
+  <div class="bar"><input id="q" placeholder="搜索角色名 / 同盟">
+  <select id="f"><option value="">全部同盟</option></select>
+  <label class="chk"><input type="checkbox" id="hd"><span>隐藏重复</span></label></div>
+  <div class="grid" id="list"></div>
+</div>
+
+<div id="panelT" style="display:none">
+  <div class="bar"><input id="tq" placeholder="输入玩家昵称或 ID 查询队伍"></div>
+  <div id="tlist"></div>
+</div>
+
+<div id="panelC" style="display:none">
+  <div class="bar">
+    <input id="cq" placeholder="按 大营,中军,前锋 顺序输入三个武将">
+    <button class="btn" id="cqBtn">反查</button>
+  </div>
+  <div id="clist"></div>
+</div>
+
+<script>
+window.onerror=function(m,u,l,c,err){
+  try{var el=document.getElementById('list');
+   if(el&&el.innerHTML.indexOf('\u6e32\u67d3\u5931\u8d25')<0){
+     el.innerHTML='<div style="color:#e06464;padding:20px;font-size:14px">JS \u9519\u8bef\uff1a'+m+'<br>\u884c '+l+'</div>';}
+  }catch(x){}
+  return false;
+};
+const D=__DATA__;const R=D.reports,IMG=D.img;
+const RES={1:['胜','win'],0:['败','lose'],2:['占领','mid']};
+// 档位表：初档=5档，之后6-15档，每档增量相等
+// 索引 0-10 对应 5-15 档
+// 索引 0-10 对应 5-15 档；档位 = quality + 4
+const TIER={
+  9:  [0,0,0,3,4,5,6,7,8,9,9],                        // 词条9：无5-7档，8档起=3，13档=8，15档=9
+  15: [5,6,7,8,9,10,11,12,13,14,15],                  // 词条15：每档+1
+  20: [10,11,12,13,14,15,16,17,18,19,20],             // 词条20：每档+1
+  30: [10,12,14,16,18,20,22,24,26,28,30],             // 词条30：每档+2
+};
+const TIERNAME=['5\u6863','6\u6863','7\u6863','8\u6863','9\u6863','10\u6863','11\u6863','12\u6863','13\u6863','14\u6863','15\u6863'];
+// 词条名 -> 满档类型(9/15/20/30)
+const FNAME={'\u4e0d\u61c8':9,'\u673a\u654f':9,'\u51fb\u865a':9,'\u4e0d\u5c48':9,'\u5954\u88ad':9,
+'\u9a81\u9510':15,'\u82f1\u52c7':15,'\u7b79\u7b97':15,'\u5929\u8d44':15,'\u6d4e\u4e16':15,'\u84c4\u9510':15,'\u4ec1\u5fc3':15,
+'\u81f3\u7b56':20,'\u7834\u654c':20,'\u9896\u609f':20,'\u5f3a\u97e7':20,'\u7a33\u56fa':20,'\u6c89\u7a33':20,'\u575a\u97e7':20,'\u5a01\u52bf':20,'\u719f\u8651':20,
+'\u6212\u5907':30,'\u7075\u52a8':30,'\u9677\u9635':30,'\u4ea2\u5389':30,'\u9a71\u706b':30,'\u70ab\u60d1':30,'\u826e\u6b62':30,'\u9009\u950b':30,'\u5584\u8c0b':30,'\u65e0\u754f':30};
+// 实测校准表（游戏内显示值为准），key = 词条名:quality
+function qToIdx(q, adv){
+  // 档位 = quality + 4，索引 = 档位 - 5 = quality - 1
+  if(q<9) return Math.max(0, Math.min(7, q-1));
+  return adv ? 10 : 8;                              // q9: 13档(8) / 15档(10)
+}
+function featVal(name,q,adv){
+  const i=qToIdx(q,adv);
+  if(name==='\u719f\u8651'){            // 熟虑：每档+2，8档起=10
+    return {v:Math.min(6+i*2,20), t:TIERNAME[i]};
+  }
+  const ty=FNAME[name]; if(!ty) return null;
+  const arr=TIER[ty]||[];
+  const v=arr[i];
+  if(v===undefined||v===0) return null;   // 词条9 在 5-7 档无值
+  return {v:v, t:TIERNAME[i]};
+}
+function pad2(n){n=String(n);return n.length<2?('0'+n):n;}
+function fmt(t){const d=new Date(t*1000),p=pad2;
+ return p(d.getMonth()+1)+'/'+p(d.getDate())+' '+p(d.getHours())+':'+p(d.getMinutes())+':'+p(d.getSeconds());}
+function heroes(arr){if(!arr||!arr.length)return '<div class="r4">无部队</div>';
+ return arr.map(x=>{const src=IMG[x.id];
+  const av=src?`<img class="av" src="${src}" loading="lazy">`:`<div class="avp">?</div>`;
+  const red=x.red>0?`<span class="rd">${'★'.repeat(x.red)}</span>`:'';
+  const gear=x.gn?`<span class="g">${x.gn}${x.gl?'+'+x.gl:''}</span>`:'';
+  let feat='';
+  if(x.fn){const fv=featVal(x.fn,x.fq,x.fa);
+   feat=fv?`<span class="f">${x.fn} <b>${fv.v}</b></span>`:`<span class="f">${x.fn}</span>`;}
+  const fl=x.rem<=0?' fl':'';
+  return `<div class="hr">${av}<div class="bd">
+   <div class="r1"><span class="nm q${x.q}">${x.n}</span>${red}<span class="pos">${x.p} Lv${x.lv}</span></div>
+   <div class="r2"><span class="t">${x.ty||'-'}</span> · 兵<span class="hp${fl}">${x.rem}</span>/${x.hp}</div>
+   <div class="r2b">伤 <b class="wd">${x.wound}</b> · 亡 <b class="dd">${x.dead}</b></div>
+   <div class="r3">${gear} ${feat}</div>
+   <div class="r4">${x.sk.join(' / ')||'-'}</div>
+  </div></div>`;}).join('');}
+function card(r){const [t,c]=RES[r.res]||['其他','unk'];
+ return `<div class="rp"><div class="hd"><span class="tag ${c}">${t}</span>
+  <span style="color:#5c6370">${r.wid||''}</span>
+  <span class="xy" title="坐标">[${r.x},${r.y}]</span>${(r.dup||1)>1?'<span class="dup">'+((r.dupIdx||1)>1?'第'+r.dupIdx+'/'+r.dup:'×'+r.dup)+'</span>':''}
+  <span class="tm">${fmt(r.t)}</span></div>
+  <div class="names"><span class="a">${r.an}</span><span class="v">VS</span><span class="d">${r.dn}</span></div>
+  <div class="duel">
+   <div class="sd"><div class="slab">攻 · ${r.au}</div>${heroes(r.a)}</div>
+   <div class="sd"><div class="slab">守 · ${r.du}</div>${heroes(r.d)}</div>
+  </div></div>`;}
+function stat(){
+ // 统计只算去重后的战斗（每场只取第一次抓取）
+ var U=R.filter(function(r){return (r.dupIdx||1)===1;});
+ let w=0,l=0,o=0;U.forEach(r=>{if(r.res===1||r.res===2)w++;else if(r.res===0)l++;else o++;});
+ const t=U.length, raw=R.length;
+ document.getElementById('sub').textContent=`总战报数 ${raw} 场，去重后 ${t} 场　胜率 ${t?(w/t*100).toFixed(1):0}%`;
+ document.getElementById('cards').innerHTML=[['总',t],['胜',w],['负',l],['其他',o],['胜率',(t?(w/t*100).toFixed(1):0)+'%']]
+  .map(([k,v])=>`<div class="card"><div class="v">${v}</div><div class="k">${k}</div></div>`).join('');
+ const us=new Set();R.forEach(r=>{if(r.au)us.add(r.au);if(r.du)us.add(r.du);});
+ const sel=document.getElementById('f');
+ [...us].sort().forEach(u=>{const o=document.createElement('option');o.value=u;o.textContent=u;sel.appendChild(o);});}
+var PAGE=30, PAGEI=1, FILTERED=[], HIDE_DUP=false;
+function applyFilter(){
+  var q=document.getElementById('q').value.trim().toLowerCase();
+  var f=document.getElementById('f').value;
+  var out=[];
+  for(var i=0;i<R.length;i++){var r=R[i];
+    if(f&&r.au!==f&&r.du!==f)continue;
+    if(HIDE_DUP&&(r.dupIdx||1)>1)continue;   // 只保留每场战斗的第一次抓取
+    if(q&&(r.an+r.dn+r.au+r.du).toLowerCase().indexOf(q)<0)continue;
+    out.push(r);}
+  FILTERED=out; PAGEI=1;
+}
+function paint(){
+  var end=Math.min(PAGE*PAGEI, FILTERED.length);
+  var buf=[];
+  for(var i=0;i<end;i++){ buf.push(card(FILTERED[i])); }
+  var html=buf.length?buf.join(''):'<div class="none">无匹配</div>';
+  if(end<FILTERED.length){
+    html+='<div style="text-align:center;padding:14px"><button id="more" style="background:#232833;border:1px solid #3a4354;color:#9fd3ff;border-radius:6px;padding:10px 22px;font-size:14px">\u52a0\u8f7d\u66f4\u591a\uff08\u5df2\u663e\u793a '+end+'/'+FILTERED.length+'\uff09</button></div>';
+  }
+  var el=document.getElementById('list');
+  el.innerHTML=html;
+  var mb=document.getElementById('more');
+  if(mb) mb.onclick=function(){PAGEI++;paint();};
+}
+function render(){applyFilter();paint();}
+function _err(where,e){
+  var msg=(e&&e.message)?e.message:String(e);
+  var st=(e&&e.stack)?String(e.stack).split('\n').slice(0,3).join(' | '):'';
+  document.getElementById('list').innerHTML='<div style="color:#e06464;padding:18px;font-size:13px;line-height:1.8">'
+   +'<b>'+where+'</b><br>'+msg+'<br><span style="color:#8b93a1;font-size:11px">'+st+'</span></div>';
+}
+try{ stat(); }catch(e){ _err('stat \u5931\u8d25', e); }
+try{ render(); }catch(e){ _err('render \u5931\u8d25', e); }
+document.getElementById('q').oninput=render;document.getElementById('f').onchange=render;
+var _hd=document.getElementById('hd');
+if(_hd) _hd.onchange=function(){ HIDE_DUP=this.checked; render(); };
+document.getElementById('dm').onclick=function(){document.body.classList.toggle('wide');
+ this.classList.toggle('on');this.textContent=this.classList.contains('on')?'\u624b\u673a\u5e03\u5c40':'\u684c\u9762\u5e03\u5c40';};
+
+/* ===== 队伍查询 ===== */
+var PL=D.players||[];
+function memHTML(x){
+  var src=IMG[x.id];
+  var av=src?('<img class="av" src="'+src+'" loading="lazy">'):'<div class="avp">?</div>';
+  var red=x.red>0?'<span class="rd">'+'\u2605'.repeat(x.red)+'</span>':'';
+  var g=x.gn?('<span class="g">'+x.gn+(x.gl?'+'+x.gl:'')+'</span>'):'';
+  var fv=(x.fn&&typeof featVal==='function')?featVal(x.fn,x.fq,x.fa):null;
+  var f=x.fn?('<span class="f">'+x.fn+' '+(fv?fv.v:x.fq)+'</span>'):'';
+  return '<div class="hr">'+av+'<div class="bd">'
+    +'<div class="r1"><span class="nm q'+x.q+'">'+x.n+'</span>'+red
+    +'<span class="pos">'+x.p+' Lv'+x.lv+'</span></div>'
+    +'<div class="r2"><span class="t">'+x.ty+'</span></div>'
+    +'<div class="r3">'+g+' '+f+'</div>'
+    +'<div class="r4">'+(x.sk&&x.sk.length?x.sk.join(' / '):'-')+'</div>'
+    +'</div></div>';
+}
+function playerHTML(p){
+  var tot=0; for(var i=0;i<p.t.length;i++) tot+=p.t[i].c;
+  var h='<div class="pl"><div class="plh"><span class="pln">'+p.n+'</span>'
+    +'<span class="pli">ID '+p.id+'</span>'
+    +'<span class="plc">'+p.t.length+' \u652f\u961f\u4f0d \u00b7 \u51fa\u6218 '+tot+' \u6b21</span></div>';
+  for(var k=0;k<p.t.length;k++){var t=p.t[k];
+    h+='<div class="tm1"><div class="tm2"><span>\u961f\u4f0d '+(k+1)+'</span>'
+      +'<span>\u51fa\u6218 <b>'+t.c+'</b> \u6b21 \u00b7 \u80dc '+t.w+' \u00b7 \u80dc\u7387 <b>'
+      +(t.c?Math.round(t.w/t.c*100):0)+'%</b></span></div><div class="tmm">';
+    for(var m=0;m<t.h.length;m++) h+=memHTML(t.h[m]);
+    h+='</div></div>';
+  }
+  return h+'</div>';
+}
+function searchTeams(){
+  var q=(document.getElementById('tq').value||'').trim().toLowerCase();
+  var box=document.getElementById('tlist');
+  if(!q){ box.innerHTML='<div class="none">\u8f93\u5165\u73a9\u5bb6\u6635\u79f0\u6216 ID \u5f00\u59cb\u67e5\u8be2\uff08\u5171 '+PL.length+' \u540d\u73a9\u5bb6\uff09</div>'; return; }
+  var hit=[];
+  for(var i=0;i<PL.length;i++){var p=PL[i];
+    if(p.n.toLowerCase().indexOf(q)>=0 || p.id.indexOf(q)>=0) hit.push(p);}
+  if(!hit.length){ box.innerHTML='<div class="none">\u672a\u627e\u5230\u5339\u914d\u7684\u73a9\u5bb6</div>'; return; }
+  var buf=[]; for(var j=0;j<hit.length && j<20;j++) buf.push(playerHTML(hit[j]));
+  box.innerHTML=buf.join('');
+}
+document.getElementById('tq').oninput=searchTeams;
+/* ===== \u901a\u7528 tab \u5207\u6362 ===== */
+var TABIDS=['r','t','c'];
+function showTab(k){
+  for(var i=0;i<TABIDS.length;i++){
+    var x=TABIDS[i];
+    var el=document.getElementById('panel'+x.toUpperCase());
+    if(el) el.style.display=(x===k?'':'none');
+    var b=document.getElementById('tab'+x.toUpperCase());
+    if(b) b.className='btn'+(x===k?' on':'');
+  }
+  try{
+    if(k==='r'){ render(); }
+    else if(k==='t'){ searchTeams(); }
+    else if(k==='c'){ searchComp(); }
+  }catch(e){ _err('\u5207\u6362\u5931\u8d25', e); }
+}
+for(var ti=0;ti<TABIDS.length;ti++){
+  (function(k){
+    var b=document.getElementById('tab'+k.toUpperCase());
+    if(b) b.onclick=function(){ showTab(k); };
+  })(TABIDS[ti]);
+}
+
+/* ===== \u9635\u5bb9\u53cd\u67e5 ===== */
+function searchComp(){
+  var box=document.getElementById('clist');
+  var raw=(document.getElementById('cq').value||'');
+  var parts=raw.split(/[,，、;；\s]+/).filter(function(x){return x&&x.length;});
+  if(parts.length!==3){
+    box.innerHTML='<div class="none">\u8bf7\u6309 <b>\u5927\u8425,\u4e2d\u519b,\u524d\u950b</b> \u987a\u5e8f\u8f93\u5165\u4e09\u4e2a\u6b66\u5c06\uff0c\u4f8b\uff1a\u66f9\u7eaf\uff0c\u6587\u9e22\uff0c\u66f9\u64cd</div>';
+    return;
+  }
+  var res=[];
+  for(var i=0;i<PL.length;i++){
+    var p=PL[i];
+    for(var j=0;j<p.t.length;j++){
+      var t=p.t[j];
+      if(!t.h||t.h.length<3) continue;
+      if(t.h[0].n===parts[0] && t.h[1].n===parts[1] && t.h[2].n===parts[2]){
+        res.push({p:p,t:t});
+      }
+    }
+  }
+  if(!res.length){
+    box.innerHTML='<div class="none">\u6ca1\u6709\u73a9\u5bb6\u4f7f\u7528\u8fc7\u3010'+parts.join(' / ')+'\u3011\u8fd9\u5957\u9635\u5bb9</div>';
+    return;
+  }
+  // \u6309\u51fa\u6218\u6b21\u6570\u964d\u5e8f
+  res.sort(function(a,b){return b.t.c-a.t.c;});
+  var total=0, win=0;
+  for(var k=0;k<res.length;k++){ total+=res[k].t.c; win+=res[k].t.w; }
+  var h='<div class="pl"><div class="plh"><span class="pln">\u3010'+parts.join(' / ')+'\u3011</span>'
+    +'<span class="pli">'+res.length+' \u540d\u73a9\u5bb6\u4f7f\u7528</span>'
+    +'<span class="plc">\u5408\u8ba1\u51fa\u6218 '+total+' \u6b21 \u00b7 \u80dc\u7387 '
+    +(total?Math.round(win/total*100):0)+'%</span></div>';
+  for(var m=0;m<res.length;m++){
+    var p2=res[m].p, t2=res[m].t;
+    h+='<div class="tm1"><div class="tm2"><span><b style="color:#e8c37a">'+p2.n+'</b>'
+      +' <span style="color:#6b7280">ID '+p2.id+'</span></span>'
+      +'<span>\u51fa\u6218 <b>'+t2.c+'</b> \u6b21 \u00b7 \u80dc '+t2.w+' \u00b7 \u80dc\u7387 <b>'
+      +(t2.c?Math.round(t2.w/t2.c*100):0)+'%</b></span></div>';
+    for(var n=0;n<t2.h.length;n++) h+=memHTML(t2.h[n]);
+    h+='</div>';
+  }
+  box.innerHTML=h+'</div>';
+}
+var cqb=document.getElementById('cqBtn');
+if(cqb) cqb.onclick=searchComp;
+var cqi=document.getElementById('cq');
+if(cqi) cqi.oninput=function(){ if((cqi.value||'').length>=2) searchComp(); };
+</script></body></html>

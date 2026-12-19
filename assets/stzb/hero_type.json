@@ -1,0 +1,198 @@
+[
+    {
+        "hero_type_id": 1, 
+        "name": "弓兵"
+    }, 
+    {
+        "hero_type_id": 11, 
+        "name": "长弓兵 "
+    }, 
+    {
+        "hero_type_id": 21, 
+        "name": "弩兵"
+    }, 
+    {
+        "hero_type_id": 31, 
+        "name": "死士"
+    }, 
+    {
+        "hero_type_id": 41, 
+        "name": "连弩兵"
+    }, 
+    {
+        "hero_type_id": 51, 
+        "name": "火矢兵"
+    }, 
+    {
+        "hero_type_id": 61, 
+        "name": "无当飞军"
+    }, 
+    {
+        "hero_type_id": 71, 
+        "name": "乡勇弓手"
+    }, 
+    {
+        "hero_type_id": 81, 
+        "name": "丹阳兵"
+    }, 
+    {
+        "hero_type_id": 91, 
+        "name": "黄巾长弓"
+    }, 
+    {
+        "hero_type_id": 101, 
+        "name": "解烦兵"
+    }, 
+    {
+        "hero_type_id": 111, 
+        "name": "白波长弓"
+    }, 
+    {
+        "hero_type_id": 121, 
+        "name": "黑山长弓"
+    }, 
+    {
+        "hero_type_id": 131, 
+        "name": "耕战营"
+    }, 
+    {
+        "hero_type_id": 141, 
+        "name": "青囊兵"
+    }, 
+    {
+        "hero_type_id": 2, 
+        "name": "步兵"
+    }, 
+    {
+        "hero_type_id": 12, 
+        "name": "重步兵"
+    }, 
+    {
+        "hero_type_id": 22, 
+        "name": "长枪兵"
+    }, 
+    {
+        "hero_type_id": 52, 
+        "name": "蛮兵"
+    }, 
+    {
+        "hero_type_id": 32, 
+        "name": "禁卫"
+    }, 
+    {
+        "hero_type_id": 42, 
+        "name": "藤甲兵"
+    }, 
+    {
+        "hero_type_id": 62, 
+        "name": "飞熊军"
+    }, 
+    {
+        "hero_type_id": 72, 
+        "name": "舷卫"
+    }, 
+    {
+        "hero_type_id": 82, 
+        "name": "黄巾兵"
+    }, 
+    {
+        "hero_type_id": 92, 
+        "name": "大戟士"
+    }, 
+    {
+        "hero_type_id": 102, 
+        "name": "白毦兵"
+    }, 
+    {
+        "hero_type_id": 112, 
+        "name": "乡勇步卒"
+    }, 
+    {
+        "hero_type_id": 122, 
+        "name": "白波轻步"
+    }, 
+    {
+        "hero_type_id": 132, 
+        "name": "黑山轻步"
+    }, 
+    {
+        "hero_type_id": 142, 
+        "name": "陷阵营"
+    }, 
+    {
+        "hero_type_id": 152, 
+        "name": "黄巾轻步"
+    }, 
+    {
+        "hero_type_id": 162, 
+        "name": "重垣军"
+    }, 
+    {
+        "hero_type_id": 172, 
+        "name": "白衣死士"
+    }, 
+    {
+        "hero_type_id": 3, 
+        "name": "骑兵"
+    }, 
+    {
+        "hero_type_id": 13, 
+        "name": "重骑兵"
+    }, 
+    {
+        "hero_type_id": 23, 
+        "name": "轻骑兵"
+    }, 
+    {
+        "hero_type_id": 33, 
+        "name": "弓骑兵"
+    }, 
+    {
+        "hero_type_id": 43, 
+        "name": "铁骑兵"
+    }, 
+    {
+        "hero_type_id": 53, 
+        "name": "象兵"
+    }, 
+    {
+        "hero_type_id": 83, 
+        "name": "羽林骑"
+    }, 
+    {
+        "hero_type_id": 93, 
+        "name": "白马义从"
+    }, 
+    {
+        "hero_type_id": 103, 
+        "name": "虎豹骑"
+    }, 
+    {
+        "hero_type_id": 113, 
+        "name": "乡勇轻骑"
+    }, 
+    {
+        "hero_type_id": 123, 
+        "name": "黄巾轻骑"
+    }, 
+    {
+        "hero_type_id": 133, 
+        "name": "白波轻骑"
+    }, 
+    {
+        "hero_type_id": 143, 
+        "name": "黑山轻骑"
+    }, 
+    {
+        "hero_type_id": 153, 
+        "name": "西凉铁骑"
+    }, 
+    {
+        "hero_type_id": 163, 
+        "name": "伏龙军"
+    }, 
+    {
+        "hero_type_id": 173, 
+        "name": "木牛流马"
+    }
+]

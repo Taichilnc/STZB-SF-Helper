@@ -1,0 +1,9 @@
+*.apk
+!release/*.apk
+*.dex
+*.idsig
+*.log
+*.jsonl
+*.db
+reports.db*
+__pycache__/
